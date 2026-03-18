@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "import:db": "node import_db.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.20.0"
+  }
+}

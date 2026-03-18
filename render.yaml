@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: smart-campus-portal
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    healthCheckPath: /
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: DB_SSL_MODE
+        sync: false
+      - key: DB_SSL_VERIFY_SERVER_CERT
+        sync: false
+      - key: DB_SSL_CA
+        sync: false
+      - key: DB_CREATE_DATABASE
+        value: "false"
